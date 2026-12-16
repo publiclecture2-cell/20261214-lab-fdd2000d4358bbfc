@@ -1,0 +1,283 @@
+{
+  "title": "서울, 외국인 아동 1,087명에 32개 언어로 초등 입학 안내…신청까지 어떻게 돕나",
+  "source": "https://goodnews.gltr-ous.us/articles/seoul-school-enrollment.html",
+  "cards": [
+    {
+      "id": "original-1",
+      "background": "#f6ecdb",
+      "layers": [
+        {
+          "kind": "image",
+          "key": "seed/card-1.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "kind": "text",
+          "x": 222,
+          "y": 105,
+          "w": 598,
+          "h": 84,
+          "text": "동네일보  /  교육",
+          "size": 29,
+          "font": "sans",
+          "color": "#8c2f30",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 218,
+          "y": 186,
+          "w": 647,
+          "h": 343,
+          "text": "초등학교 입학,\n32개 언어로 안내",
+          "size": 79,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 900,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 468,
+          "w": 633,
+          "h": 144,
+          "text": "서울에 사는 외국인 아동의\n2027학년도 입학 준비",
+          "size": 33,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 49,
+          "w": 626,
+          "h": 61,
+          "text": "동네일보  /  01 · 04  /  AI 삽화",
+          "size": 21,
+          "font": "sans",
+          "color": "#655548",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "original-2",
+      "background": "#f6ecdb",
+      "layers": [
+        {
+          "kind": "image",
+          "key": "seed/card-2.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "kind": "text",
+          "x": 222,
+          "y": 105,
+          "w": 598,
+          "h": 84,
+          "text": "누가 안내를 받나요?",
+          "size": 29,
+          "font": "sans",
+          "color": "#8c2f30",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 218,
+          "y": 186,
+          "w": 647,
+          "h": 351,
+          "text": "1,087명",
+          "size": 121,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 900,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 238,
+          "y": 417,
+          "w": 633,
+          "h": 150,
+          "text": "2027학년도 초등학교에 들어갈 나이의\n서울 거주 등록 외국인 아동입니다.",
+          "size": 34,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 49,
+          "w": 626,
+          "h": 61,
+          "text": "동네일보  /  02 · 04  /  AI 삽화",
+          "size": 21,
+          "font": "sans",
+          "color": "#655548",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "original-3",
+      "background": "#f6ecdb",
+      "layers": [
+        {
+          "kind": "image",
+          "key": "seed/card-3.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "kind": "text",
+          "x": 222,
+          "y": 105,
+          "w": 598,
+          "h": 84,
+          "text": "안내는 어떻게 오나요?",
+          "size": 29,
+          "font": "sans",
+          "color": "#8c2f30",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 218,
+          "y": 186,
+          "w": 647,
+          "h": 343,
+          "text": "연말까지\n다국어 안내",
+          "size": 79,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 900,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 468,
+          "w": 633,
+          "h": 144,
+          "text": "서울시는 자치구를 통해 먼저 문자를 보내고,\n안내문은 등기우편으로 보낼 계획입니다.",
+          "size": 33,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 49,
+          "w": 626,
+          "h": 61,
+          "text": "동네일보  /  03 · 04  /  AI 삽화",
+          "size": 21,
+          "font": "sans",
+          "color": "#655548",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "original-4",
+      "background": "#f6ecdb",
+      "layers": [
+        {
+          "kind": "image",
+          "key": "seed/card-4.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "kind": "text",
+          "x": 222,
+          "y": 105,
+          "w": 598,
+          "h": 84,
+          "text": "입학 신청은 어떻게 하나요?",
+          "size": 29,
+          "font": "sans",
+          "color": "#8c2f30",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 218,
+          "y": 186,
+          "w": 647,
+          "h": 330,
+          "text": "보호자가 학교에\n직접 신청",
+          "size": 76,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 900,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 468,
+          "w": 633,
+          "h": 144,
+          "text": "안내문에서 신청할 학교와\n예비소집일, 입학일을 확인하세요.",
+          "size": 33,
+          "font": "sans",
+          "color": "#202943",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 49,
+          "w": 626,
+          "h": 61,
+          "text": "동네일보  /  04 · 04  /  AI 삽화",
+          "size": 21,
+          "font": "sans",
+          "color": "#655548",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "kind": "text",
+          "x": 223,
+          "y": 601,
+          "w": 633,
+          "h": 95,
+          "text": "서울, 외국인 아동 1,087명에 32개 언어로 초등 입학 안내…신청까지 어떻게 돕나\nhttps://goodnews.gltr-ous.us/articles/seoul-school-enrollment.html",
+          "size": 22,
+          "font": "sans",
+          "color": "#433d3b",
+          "weight": 400,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

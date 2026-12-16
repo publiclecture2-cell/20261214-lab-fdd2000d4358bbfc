@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8c2527">
+<title>앱 설치 안내 · 동네일보</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/dongne-180.png">
+<style>
+@font-face{font-family:KoPub;src:url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611021659@webfont-32/webfont-32/KoPubBatang-Regular.woff2") format("woff2");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;border-top:5px solid #8c2527;background:#fffcf5;color:#211e1a;font:17px/1.65 KoPub,serif}
+main{max-width:800px;margin:auto;padding:28px 20px 45px}
+header{text-align:center;border-bottom:1px solid #d9cfc2;padding-bottom:24px}
+.brand{font-size:clamp(40px,8vw,62px);font-weight:bold;letter-spacing:-.07em;color:#8c2527}
+h1{font-size:25px;margin:5px 0 12px}h2{font-size:21px;margin:0 0 10px}
+figure{margin:0 auto 15px}figure img{display:block;margin:auto;width:min(224px,100%);height:auto}
+figcaption{font-size:14px;color:#655950;margin-top:8px}
+a{color:#8c2527;text-underline-offset:3px}
+.open{display:inline-block;padding:8px 20px;background:#8c2527;color:#fff;text-decoration:none;font-weight:bold}
+a:focus-visible{outline:2px solid #8c2527;outline-offset:3px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+ol{margin:0;padding-left:1.5em}li+li{margin-top:8px}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.steps section+section{border-top:1px solid #d9cfc2;padding-top:18px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand">동네일보</div>
+  <h1>앱 설치 안내</h1>
+  <figure>
+    <img src="/images/install-qr.png" width="384" height="384" alt="동네일보 앱 설치 안내 페이지로 연결되는 QR 코드">
+    <figcaption><a href="https://goodnews.gltr-ous.us/install.html">설치 안내 주소</a></figcaption>
+  </figure>
+  <a class="open" href="https://goodnews.gltr-ous.us/">앱 열기</a>
+</header>
+<div class="steps">
+  <section>
+    <h2>아이폰 · Safari</h2>
+    <ol>
+      <li>Safari에서 <a href="https://goodnews.gltr-ous.us/">동네일보 홈페이지</a>를 엽니다.</li>
+      <li><strong>공유 → 홈 화면에 추가</strong>를 누릅니다.</li>
+      <li><strong>웹 앱으로 열기</strong>를 켠 뒤 <strong>추가</strong>를 누릅니다.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>안드로이드 · Chrome</h2>
+    <ol>
+      <li>Chrome에서 <a href="https://goodnews.gltr-ous.us/">동네일보 홈페이지</a>를 엽니다.</li>
+      <li><strong>더보기(⋮) → 설치 및 바로가기 만들기</strong>를 누릅니다.</li>
+      <li><strong>설치</strong>를 누릅니다. Chrome 버전에 따라 <strong>홈 화면에 추가 → 설치</strong>로 표시될 수 있습니다.</li>
+    </ol>
+  </section>
+</div>
+</main>
+</body>
+</html>

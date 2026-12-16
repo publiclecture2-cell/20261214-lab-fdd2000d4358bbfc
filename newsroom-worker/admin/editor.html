@@ -1,0 +1,25 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>카드뉴스 관리자 · 동네일보</title><link rel="stylesheet" href="/admin-assets/style.css"><script defer src="/admin-assets/editor.js"></script></head>
+<body><header><a href="/">동네일보</a><button id="logout">로그아웃</button></header>
+<main><h1>카드뉴스 편집기</h1>
+<div class="actions"><button id="import">기존 카드 4장 불러오기</button><button id="new">새 카드 4장</button><button id="undo">되돌리기</button><button id="save" class="primary">저장</button><button id="delete">저장본 삭제</button></div>
+<p id="notice" role="status"></p>
+<section class="metadata" aria-label="기사 정보"><label>기사 제목<input id="article-title" maxlength="350"></label><label>원문 주소<input id="article-source" type="url" maxlength="1800" placeholder="https://"></label></section>
+<div class="workspace"><section class="stage" aria-label="카드 미리보기">
+<nav id="cards" aria-label="카드 선택"></nav><div class="actions"><button id="earlier">앞으로 이동</button><button id="later">뒤로 이동</button><button id="download">이 카드 PNG</button></div>
+<canvas id="preview" width="1080" height="1350" aria-label="인스타그램 카드 미리보기, 1080×1350픽셀"></canvas><p class="hint">인스타그램 세로 피드 · 1080 × 1350 · 4:5</p>
+</section><section class="properties" aria-label="카드 편집">
+<label>배경색<input type="color" id="background"></label>
+<div class="actions"><button id="add-text">글자 추가</button><button id="add-image">이미지 추가</button><button id="flat">합쳐진 PNG 불러오기</button></div>
+<input id="upload" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+<p class="hint">합쳐진 PNG 위에 글자나 이미지를 추가할 수 있습니다. PNG 안의 기존 글자를 고치려면 편집 가능한 원본을 불러오거나 글자 없는 배경 위에 텍스트 상자를 새로 배치하세요.</p>
+<label>선택한 요소<select id="layer"></select></label><div class="actions"><button id="replace">이미지 교체</button><button id="remove">요소 삭제</button></div>
+<section id="text-fields"><label>문구<textarea id="text" rows="4" maxlength="2500"></textarea></label>
+<div class="controls">
+<label>글꼴<select id="font"><option value="serif">명조</option><option value="sans">고딕</option><option value="mono">고정폭</option></select></label>
+<label>크기<input id="size" type="number" min="12" max="220"></label><label>글자색<input type="color" id="color"></label>
+<label>굵기<select id="weight"><option value="400">보통</option><option value="700">굵게</option><option value="900">아주 굵게</option></select></label>
+<label>정렬<select id="align"><option value="left">왼쪽</option><option value="center">가운데</option><option value="right">오른쪽</option></select></label>
+</div></section>
+<div id="geometry" class="controls"><label>가로 위치<input id="x" type="number" min="0"></label><label>세로 위치<input id="y" type="number" min="0"></label><label>너비<input id="w" type="number" min="45"></label><label>높이<input id="h" type="number" min="45"></label></div>
+<p class="hint">요소를 끌어 옮기고 오른쪽 아래 손잡이로 크기를 바꿀 수 있습니다.</p>
+</section></div></main></body></html>
